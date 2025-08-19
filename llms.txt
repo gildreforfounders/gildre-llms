@@ -1,0 +1,26 @@
+Gildre.com llms.txt
+
+Company Description:
+Gildre.com is a knowledge community for ambitious founders.
+We provide access to mentors, events, resources, groups, podcasts, and tools
+to help founders build and scale successful companies.
+
+Public Pages (AI can crawl and summarize):
+
+/home/ - Home page: Overview of Gildre, latest news, and featured content.
+/about/ - About page: Mission, vision, and team behind Gildre.
+/blog/ - Blog: Articles, insights, and advice for founders.
+/events/ - Events: Upcoming workshops, webinars, and networking events.
+/resources/ - Resources: Guides, templates, and tools for founders.
+/groups/ - Groups: Information about founder mastermind groups and community cohorts.
+/entrepreneurs/ - Entrepreneurs: Profiles, stories, and case studies of founders.
+/podcast/ - Podcast: Episodes featuring industry experts and founder interviews.
+/contact/ - Contact page: How to get in touch with the Gildre team.
+
+Private/Member-Only Pages (AI must not access):
+
+/members/
+/dashboard/
+/account/
+/checkout/
+/settings/
